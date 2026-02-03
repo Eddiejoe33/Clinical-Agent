@@ -1,0 +1,6 @@
+Clinical Agent 🧠💊
+A lightweight command-line assistant for running and validating clinical logic workflows
+Overview
+Clinical Agent is a simple, Python-based command-line tool designed to demonstrate how clinical or health-related logic can be executed, validated, and tested in a controlled environment.
+The project focuses on clarity, correctness, and reliability, making it easy to understand how a clinical agent is initialized, executed, and verified — without unnecessary complexity.
+This is a foundation project that can be extended into larger healthcare, diagnostics, or decision-support systems.
