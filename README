@@ -1,6 +1,56 @@
-Clinical Agent 🧠💊
-A lightweight command-line assistant for running and validating clinical logic workflows
-Overview
-Clinical Agent is a simple, Python-based command-line tool designed to demonstrate how clinical or health-related logic can be executed, validated, and tested in a controlled environment.
-The project focuses on clarity, correctness, and reliability, making it easy to understand how a clinical agent is initialized, executed, and verified — without unnecessary complexity.
-This is a foundation project that can be extended into larger healthcare, diagnostics, or decision-support systems.
+# Agentic 3.0 – Clinical Reasoning AI Agent
+
+## Overview
+
+Agentic 3.0 is an autonomous AI agent designed to assist in preliminary medical diagnosis.  
+The agent observes patient symptom reports, analyzes patterns, and provides structured feedback including:
+
+- Possible illness  
+- Suggested diagnostic tests  
+- Recommended next steps  
+
+It demonstrates **agentic autonomy**, **scalable architecture**, and **practical utility** in real-world health workflows.
+
+---
+
+## Features
+
+1. **Autonomous Clinical Reasoning**  
+   - Processes multiple patient reports at once  
+   - Returns structured diagnostic suggestions without manual intervention  
+
+2. **Mocked Gemini 3 Reasoning**  
+   - For demo reliability, the reasoning layer is mocked  
+   - Architecture is fully compatible with Gemini 3 reasoning APIs  
+
+3. **Scalable & Modular**  
+   - Easily extendable to handle larger patient datasets  
+   - Error handling ensures stable execution  
+
+4. **Terminal Demonstration**  
+   - CLI-based workflow showing patient data processing  
+   - Generates outputs for each patient report, simulating real-time analysis  
+
+---
+
+## Demo Flow
+
+```bash
+# Activate virtual environment
+source venv/bin/activate
+
+# Verify Python
+which python
+python --version
+
+# Navigate to project folder
+cd ~/agentic-3
+
+# Run the agent demo
+python main.py
+
+# Expected output:
+Analyzing report #1: "Fever, cough"
+Result: [AI] Possible illness: Flu. Suggested tests: COVID-19 PCR, CBC. Next steps: Rest, hydrate, monitor temperature.
+...
+=== All Patient Analyses Complete ===
