@@ -1,56 +1,46 @@
-# Agentic 3.0 – Clinical Reasoning AI Agent
+Agentic 3.0 – Gemini-Powered Clinical Reasoning Agent
+Overview
+Agentic 3.0 is an autonomous AI agent that performs preliminary clinical reasoning using the Gemini API as its core reasoning engine.
+The agent processes patient symptom reports and returns:
+Possible illness indicators
+Suggested diagnostic tests
+Recommended next steps
+Built to demonstrate agentic behavior, Gemini integration, and real-world healthcare relevance.
+Key Features
+Gemini API Integration
+Gemini is used as the primary reasoning engine via a Flask service.
+Autonomous Agent Flow
+Processes multiple patient reports automatically with no manual prompting.
+Scalable Design
+Modular architecture that can handle increasing patient inputs.
+Terminal Demo Ready
+Clear CLI workflow suitable for live hackathon demos.
+Architecture
+Copy code
 
-## Overview
-
-Agentic 3.0 is an autonomous AI agent designed to assist in preliminary medical diagnosis.  
-The agent observes patient symptom reports, analyzes patterns, and provides structured feedback including:
-
-- Possible illness  
-- Suggested diagnostic tests  
-- Recommended next steps  
-
-It demonstrates **agentic autonomy**, **scalable architecture**, and **practical utility** in real-world health workflows.
-
----
-
-## Features
-
-1. **Autonomous Clinical Reasoning**  
-   - Processes multiple patient reports at once  
-   - Returns structured diagnostic suggestions without manual intervention  
-
-2. **Mocked Gemini 3 Reasoning**  
-   - For demo reliability, the reasoning layer is mocked  
-   - Architecture is fully compatible with Gemini 3 reasoning APIs  
-
-3. **Scalable & Modular**  
-   - Easily extendable to handle larger patient datasets  
-   - Error handling ensures stable execution  
-
-4. **Terminal Demonstration**  
-   - CLI-based workflow showing patient data processing  
-   - Generates outputs for each patient report, simulating real-time analysis  
-
----
-
-## Demo Flow
-
-```bash
-# Activate virtual environment
+main.py → Agent Controller
+        → gemini_flask_app.py
+        → Gemini API (reasoning)
+Run the Demo
+Copy code
+Bash
+# Activate environment
 source venv/bin/activate
 
-# Verify Python
-which python
-python --version
+# Start Gemini reasoning service
+python gemini_flask_app.py
 
-# Navigate to project folder
-cd ~/agentic-3
-
-# Run the agent demo
+# Run the agent
 python main.py
-
-# Expected output:
+Sample Output
+Copy code
+Text
 Analyzing report #1: "Fever, cough"
-Result: [AI] Possible illness: Flu. Suggested tests: COVID-19 PCR, CBC. Next steps: Rest, hydrate, monitor temperature.
-...
+Gemini Result:
+Possible illness: Flu
+Suggested tests: COVID-19 PCR, CBC
+Next steps: Rest, hydrate, monitor temperature
+
 === All Patient Analyses Complete ===
+Disclaimer
+This project is for demonstration purposes only and does not replace professional medical advice.
